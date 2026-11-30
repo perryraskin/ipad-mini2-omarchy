@@ -1,5 +1,7 @@
 # Test installation from Orchard main: iPad mini 2 Cellular
 
+> **Historical November 24 draft.** See the [November 30 status](STATUS.md#2026-11-30-j86-compatibility-and-graphical-installer) for newer compatibility and installer findings.
+
 > **WARNING — J86 / iPad4,5 is untested upstream.** All implemented features are untested on this board; other features, including GPU desktop, are missing. Boot is tethered on every cold start. This is a proposed test procedure for [Henrik's request](https://github.com/OrchardLinux/orchard/pull/66#issuecomment-7138279929), **not a qualified installation** or approval to run it. See [status](STATUS.md) and the [J86 profile](https://github.com/OrchardLinux/orchard/blob/53a24f1ef46e1bce8ec9539a2100fa6abfe44424/devices/j86/device.toml). No device operations were performed while preparing this document.
 
 Verified 2026-11-24 against Orchard main `53a24f1`, Omarchy A main `ebe8f05`, and Resize APFS `d1301cd`. Commands below are for review and later, separately authorized execution. Our existing known-good RAM profile remains unchanged.

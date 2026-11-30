@@ -14,7 +14,7 @@ qualified J86 upgrades. J85m/J86m/J87m are Mini 3 boards. Keep the known-good
 charging, Wi-Fi and storage source. These are Air 1 references, not tested Mini 2
 features; see the [new source review](research/A7-UPDATE-2026-11-07.md).
 J72 internal-root progress makes an A7 storage path plausible,
-but Mini 2 internal installation remains unqualified and disabled. See the
+and this RAM workflow keeps internal installation disabled. For upstream J86 install support, see the [November 30 status](docs/STATUS.md#2026-11-30-j86-compatibility-and-graphical-installer). See the
 [verified community update](research/A7-UPDATE-2026-11-06.md), [roadmap](ROADMAP.md)
 and [ordered iPad steps](HANDS-ON-QUEUE.md). RAM boot stays the default; APFS
 resizing/snapshot deletion requires a verified backup and explicit approval.
