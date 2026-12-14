@@ -230,6 +230,6 @@
   "wifi/tools/driver-bind-plan.py": "a54d1d8f47305c235348682cd88e40cce1d21136cbf4fa890e4a006d3a634f99",
   "wifi/tools/prepare-ram-firmware.py": "dafb530fadb29bcf7fcfb62ba2eb4310146b426e4f3a130af2a593c966b3cb27",
   "wifi/tools/stage-driver-firmware.py": "9c661cbfd2c7e1ba2e6aea874db5f962e52cfe60ee4dcfe86366ae28bddb71b1",
-  "docs/STATUS.md": "bdf24484c7c126d629c40b854dcb3c6ca558c1e1178cb786d00ecfdd7df56eac",
+  "docs/STATUS.md": "cf3681891996bfc4fd1262b875841b70189ac6d8b3c1df764f8386dfba42cab6",
   "docs/INSTALL-from-orchard-main.md": "2be07029bbee537858714d6e9a03ca3d818027edca0c4e862b0b59e640d00559"
 }
